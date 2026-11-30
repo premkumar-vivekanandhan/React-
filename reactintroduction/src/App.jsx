@@ -35,12 +35,16 @@ function App() {
       <Route path='get' element={<Get></Get>}></Route>
       <Route path='put' element={<Put></Put>}></Route>
       <Route path="delete" element={<Deletes></Deletes>}></Route>
+      
       </Route>
-      <Route path='/content' element={<MainContent></MainContent>}></Route>
+      <Route path='/content' element={<MainContent></MainContent>}>
+
+      </Route>
     
     </Routes>
     
    </BrowserRouter>
+   
   )
 }
 
